@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://nnxjvcu3dqeh"]
+
+[ext_resource type="Script" uid="uid://boxrus1noqbbp" path="res://Scripts/LevelBase.cs" id="1_qjy1y"]
+[ext_resource type="PackedScene" uid="uid://dp07sl4gefcbx" path="res://Scene/Player.tscn" id="2_bcosh"]
+[ext_resource type="Texture2D" uid="uid://cikrotcgot5hh" path="res://Assets/Environment/PNG/tree.png" id="3_gkjhl"]
+
+[node name="Level1" type="Node2D" unique_id=1589303371]
+script = ExtResource("1_qjy1y")
+
+[node name="Label" type="Label" parent="." unique_id=1228076826]
+offset_left = 460.0
+offset_top = 40.0
+offset_right = 710.0
+offset_bottom = 140.0
+theme_override_font_sizes/font_size = 52
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Back" type="Button" parent="." unique_id=730926391]
+offset_left = 990.0
+offset_top = 540.0
+offset_right = 1110.0
+offset_bottom = 600.0
+text = "Back"
+
+[node name="Player" parent="." unique_id=839002700 instance=ExtResource("2_bcosh")]
+position = Vector2(224, 515)
+
+[node name="Tree" type="Sprite2D" parent="." unique_id=1473511399]
+position = Vector2(89, 515)
+texture = ExtResource("3_gkjhl")

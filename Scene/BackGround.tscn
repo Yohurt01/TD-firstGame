@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://b4ndkmiy8to4"]
+
+[ext_resource type="Script" uid="uid://bxs83fexfj0qw" path="res://Scripts/BackGround.cs" id="1_fucjb"]
+[ext_resource type="Texture2D" uid="uid://cidgla3oqkmoa" path="res://Assets/MountainsLayers/sky.png" id="2_odcef"]
+[ext_resource type="Texture2D" uid="uid://nei8g3fblyr7" path="res://Assets/MountainsLayers/near-clouds.png" id="3_0kw8v"]
+[ext_resource type="Texture2D" uid="uid://bcnsdxg457gf4" path="res://Assets/MountainsLayers/far-mountains.png" id="4_qq3f0"]
+[ext_resource type="Texture2D" uid="uid://cub65x0y0ym76" path="res://Assets/MountainsLayers/mountains.png" id="5_b3urm"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_km8n0"]
+load_path = "res://.godot/imported/far-clouds.png-8020433bd01f703b0a847e174f4f3b22.ctex"
+
+[node name="ParallaxBackground" type="ParallaxBackground" unique_id=707815540]
+
+[node name="Sky" type="Parallax2D" parent="." unique_id=1215496285]
+
+[node name="Sky" type="Sprite2D" parent="Sky" unique_id=865920425]
+position = Vector2(0, -36)
+scale = Vector2(3.7500002, 3.7499998)
+texture = ExtResource("2_odcef")
+centered = false
+
+[node name="FarClouds" type="Parallax2D" parent="." unique_id=1247883600]
+repeat_size = Vector2(460, 0)
+repeat_times = 5
+script = ExtResource("1_fucjb")
+ScrollSpeed_y = 100.0
+
+[node name="FarClouds" type="Sprite2D" parent="FarClouds" unique_id=1927513922]
+scale = Vector2(3.6, 3.6)
+texture = SubResource("CompressedTexture2D_km8n0")
+centered = false
+
+[node name="NearClouds" type="Parallax2D" parent="." unique_id=1596609948]
+repeat_size = Vector2(519, 0)
+repeat_times = 5
+script = ExtResource("1_fucjb")
+ScrollSpeed_x = 30.0
+ScrollSpeed_y = 120.0
+
+[node name="NearClouds" type="Sprite2D" parent="NearClouds" unique_id=1563363490]
+scale = Vector2(3.6, 3.6)
+texture = ExtResource("3_0kw8v")
+centered = false
+
+[node name="FarMountains" type="Parallax2D" parent="." unique_id=2051409176]
+repeat_size = Vector2(575, 0)
+repeat_times = 5
+script = ExtResource("1_fucjb")
+ScrollSpeed_x = 60.0
+ScrollSpeed_y = 140.0
+
+[node name="FarMountains2" type="Sprite2D" parent="FarMountains" unique_id=999550787]
+scale = Vector2(3.6, 3.6)
+texture = ExtResource("4_qq3f0")
+centered = false
+
+[node name="NearMountains" type="Parallax2D" parent="." unique_id=1558867503]
+repeat_size = Vector2(1152, 0)
+script = ExtResource("1_fucjb")
+ScrollSpeed_x = 100.0
+ScrollSpeed_y = 160.0
+
+[node name="Mountains" type="Sprite2D" parent="NearMountains" unique_id=1797315199]
+scale = Vector2(3.6, 3.6)
+texture = ExtResource("5_b3urm")
+centered = false

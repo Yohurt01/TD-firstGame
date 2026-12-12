@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bel2yoqyihx3d"]
+
+[ext_resource type="Script" uid="uid://boxrus1noqbbp" path="res://Scripts/LevelBase.cs" id="1_741by"]
+
+[node name="Level5" type="Node2D" unique_id=1589303371]
+script = ExtResource("1_741by")
+
+[node name="Label" type="Label" parent="." unique_id=727546823]
+offset_left = 460.0
+offset_top = 40.0
+offset_right = 710.0
+offset_bottom = 140.0
+theme_override_font_sizes/font_size = 52
+text = "5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Back" type="Button" parent="." unique_id=279431232]
+offset_left = 990.0
+offset_top = 540.0
+offset_right = 1110.0
+offset_bottom = 600.0
+text = "Back"

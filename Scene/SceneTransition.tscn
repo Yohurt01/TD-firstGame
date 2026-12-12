@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://c60deu1bo80fy"]
+
+[ext_resource type="Script" uid="uid://bylimlowvcion" path="res://Scripts/SceneTransition.cs" id="1_v1yu2"]
+
+[sub_resource type="Animation" id="Animation_1xsv7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_ku784"]
+resource_name = "fade_to_black"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dfxki"]
+_data = {
+&"RESET": SubResource("Animation_1xsv7"),
+&"fade_to_black": SubResource("Animation_ku784")
+}
+
+[node name="SceneTransition" type="CanvasLayer" unique_id=1829625537]
+layer = 100
+script = ExtResource("1_v1yu2")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1671016742]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=295964405]
+libraries/ = SubResource("AnimationLibrary_dfxki")

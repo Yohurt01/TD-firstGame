@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://o01t2p3burry"]
+
+[ext_resource type="Script" uid="uid://cqy26ncjtghmo" path="res://Scripts/LevelSelecter.cs" id="1_cyqbr"]
+
+[node name="LevelSelecter" type="Node2D" unique_id=465352995]
+script = ExtResource("1_cyqbr")
+
+[node name="Level1" type="Button" parent="." unique_id=570890871]
+offset_left = 80.0
+offset_top = 70.0
+offset_right = 180.0
+offset_bottom = 170.0
+theme_override_font_sizes/font_size = 52
+text = "1"
+
+[node name="Level2" type="Button" parent="." unique_id=1724009901]
+offset_left = 260.0
+offset_top = 70.0
+offset_right = 360.0
+offset_bottom = 170.0
+theme_override_font_sizes/font_size = 52
+text = "2"
+
+[node name="Level3" type="Button" parent="." unique_id=432395406]
+offset_left = 440.0
+offset_top = 70.0
+offset_right = 540.0
+offset_bottom = 170.0
+theme_override_font_sizes/font_size = 52
+text = "3"
+
+[node name="Level4" type="Button" parent="." unique_id=1689672968]
+offset_left = 620.0
+offset_top = 70.0
+offset_right = 720.0
+offset_bottom = 170.0
+theme_override_font_sizes/font_size = 52
+text = "4"
+
+[node name="Level5" type="Button" parent="." unique_id=2055628042]
+offset_left = 800.0
+offset_top = 70.0
+offset_right = 900.0
+offset_bottom = 170.0
+theme_override_font_sizes/font_size = 52
+text = "5"
+
+[node name="Level6" type="Button" parent="." unique_id=1101701227]
+offset_left = 980.0
+offset_top = 70.0
+offset_right = 1080.0
+offset_bottom = 170.0
+theme_override_font_sizes/font_size = 52
+text = "6"
+
+[node name="Back" type="Button" parent="." unique_id=138486981]
+offset_left = 990.0
+offset_top = 540.0
+offset_right = 1110.0
+offset_bottom = 600.0
+text = "Back"
