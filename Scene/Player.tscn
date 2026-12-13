@@ -145,7 +145,7 @@ animations = [{
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_r81e3"]
 radius = 3.0
-height = 16.0
+height = 10.0
 
 [node name="Player" type="CharacterBody2D" unique_id=839002700]
 script = ExtResource("1_mymiu")
@@ -155,7 +155,7 @@ sprite_frames = SubResource("SpriteFrames_x2cii")
 animation = &"run_side"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1494684188]
-position = Vector2(0, 9)
+position = Vector2(0, 11)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_r81e3")
 

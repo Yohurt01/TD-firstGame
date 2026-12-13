@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://crev2inf1u6xe"]
 
 [ext_resource type="Script" uid="uid://bxy5d1pt5mle7" path="res://Scripts/MainMenu.cs" id="1_ftydy"]
+[ext_resource type="FontFile" uid="uid://cpcwft0eemmpv" path="res://Assets/Pixel font.ttf" id="2_87ipw"]
 
 [node name="Main menu" type="Node2D" unique_id=721306731]
 script = ExtResource("1_ftydy")
@@ -10,6 +11,7 @@ offset_left = 250.0
 offset_top = 440.0
 offset_right = 490.0
 offset_bottom = 520.0
+theme_override_fonts/font = ExtResource("2_87ipw")
 theme_override_font_sizes/font_size = 32
 text = "Play"
 
@@ -18,5 +20,6 @@ offset_left = 670.0
 offset_top = 440.0
 offset_right = 910.0
 offset_bottom = 520.0
+theme_override_fonts/font = ExtResource("2_87ipw")
 theme_override_font_sizes/font_size = 32
 text = "Quit"

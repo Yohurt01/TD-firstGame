@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://bj6t383t20fgn"]
+
+[ext_resource type="Texture2D" uid="uid://pmr23pbdcv8g" path="res://Assets/Environment/castle.webp" id="1_m60jb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hva3m"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7wows"]
+atlas = ExtResource("1_m60jb")
+region = Rect2(0, 0, 268, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_67xto"]
+atlas = ExtResource("1_m60jb")
+region = Rect2(268, 0, 268, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_03aui"]
+atlas = ExtResource("1_m60jb")
+region = Rect2(536, 0, 268, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xowb1"]
+atlas = ExtResource("1_m60jb")
+region = Rect2(804, 0, 268, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fo6f4"]
+atlas = ExtResource("1_m60jb")
+region = Rect2(1072, 0, 268, 756)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gkjhl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7wows")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_67xto")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_03aui")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xowb1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fo6f4")
+}],
+"loop": 1,
+"name": &"exit_door",
+"speed": 5.0
+}]
+
+[node name="Castle" type="StaticBody2D" unique_id=1906112144]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=906156359]
+shape = SubResource("RectangleShape2D_hva3m")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1616578248]
+sprite_frames = SubResource("SpriteFrames_gkjhl")
+animation = &"exit_door"
+frame_progress = 0.55727667
